@@ -43,3 +43,5 @@
 .vs
 .vscode
 .buildenv/build
+build/
+release/
